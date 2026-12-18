@@ -42,7 +42,7 @@ IC por bootstrap de entidades (2.000 reamostragens, semente 2026). Comandos, em 
 
 ## Desenho final: dois cenários de treino, o mesmo teste (18/12/2026)
 
-Esta é a comparação usada na apresentação e no relatório v2. Substitui a "simulação do dia 150", que testava só o corte 150 e por isso não era comparável ao teste oficial.
+Esta é a comparação usada na apresentação e no relatório. Substitui a "simulação do dia 150", que testava só o corte 150 e por isso não era comparável ao teste oficial.
 
 | Cenário | Treino | Teste | GRU (M0) | LightGBM (M1 a M3) |
 |--|--|--|--|--|
