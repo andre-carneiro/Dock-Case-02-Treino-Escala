@@ -1,0 +1,1413 @@
+{
+  "ambiente": {
+    "python": "3.12.6 (main, Sep  6 2024, 19:03:47) [Clang 15.0.0 (clang-1500.3.9.4)]",
+    "os": "macOS-26.6.2-arm64-arm-64bit",
+    "arch": "arm64",
+    "cpus": 10,
+    "ram_gib": 16.0,
+    "seed_dados": 0
+  },
+  "resumo": {
+    "original_s": 48.41952658374794,
+    "revisado_s": 14.68222220777534,
+    "aceleracao_total": 3.297833658865765,
+    "aceleracao_2_processos": 2.0417489610476043,
+    "eficiencia_2_processos": 1.0208744805238021,
+    "R1": {
+      "tempo_s": {
+        "mediana": 24.39190141716972,
+        "min": 20.350511791184545,
+        "max": 24.579881082987413
+      },
+      "treino_s": {
+        "mediana": 15.35764258285053,
+        "min": 12.767756624845788,
+        "max": 17.0464834170416
+      },
+      "exemplos_s": {
+        "mediana": 2494.1327937123015,
+        "min": 2247.0323680781557,
+        "max": 3000.0571851018226
+      },
+      "ap": {
+        "mediana": 0.24369923748000386,
+        "min": 0.24085379562979908,
+        "max": 0.25264414080402753
+      },
+      "rss_pico_mib": {
+        "mediana": 937.359375,
+        "min": 820.046875,
+        "max": 937.78125
+      },
+      "cpu_media_pct": {
+        "mediana": 148.5843058035996,
+        "min": 136.33646640460907,
+        "max": 157.49986336896123
+      }
+    },
+    "R2": {
+      "tempo_s": {
+        "mediana": 22.15109937498346,
+        "min": 19.078108875080943,
+        "max": 22.58980316692032
+      },
+      "treino_s": {
+        "mediana": 14.122957166982815,
+        "min": 11.917691041948274,
+        "max": 14.251555416965857
+      },
+      "exemplos_s": {
+        "mediana": 2712.179860571166,
+        "min": 2687.706631263613,
+        "max": 3214.045393958976
+      },
+      "ap": {
+        "mediana": 0.2548159225993835,
+        "min": 0.2518854610513784,
+        "max": 0.25591868226465525
+      },
+      "rss_pico_mib": {
+        "mediana": 819.28125,
+        "min": 806.875,
+        "max": 922.234375
+      },
+      "cpu_media_pct": {
+        "mediana": 152.4490070146923,
+        "min": 150.0809019825648,
+        "max": 159.6899715924844
+      }
+    },
+    "R3": {
+      "tempo_s": {
+        "mediana": 13.103092750068754,
+        "min": 12.790104333078489,
+        "max": 17.432848499855027
+      },
+      "treino_s": {
+        "mediana": 6.881157374940813,
+        "min": 6.7286074159201235,
+        "max": 9.133488666964695
+      },
+      "exemplos_s": {
+        "mediana": 5566.505445652515,
+        "min": 4193.797287836287,
+        "max": 5692.708406403884
+      },
+      "ap": {
+        "mediana": 0.2548159225993835,
+        "min": 0.2518854610513784,
+        "max": 0.25591868226465525
+      },
+      "rss_pico_mib": {
+        "mediana": 896.40625,
+        "min": 821.109375,
+        "max": 954.515625
+      },
+      "cpu_media_pct": {
+        "mediana": 155.87886223191717,
+        "min": 133.81211379307285,
+        "max": 157.62954685880496
+      }
+    },
+    "R4": {
+      "tempo_s": {
+        "mediana": 12.884409124962986,
+        "min": 11.952383833006024,
+        "max": 14.63176624989137
+      },
+      "treino_s": {
+        "mediana": 6.629292249912396,
+        "min": 6.4237885838374496,
+        "max": 7.632529709022492
+      },
+      "exemplos_s": {
+        "mediana": 5777.992364193354,
+        "min": 5018.519607558218,
+        "max": 5962.836338726129
+      },
+      "ap": {
+        "mediana": 0.2548159225993835,
+        "min": 0.2518854610513784,
+        "max": 0.25591868226465525
+      },
+      "rss_pico_mib": {
+        "mediana": 908.75,
+        "min": 878.984375,
+        "max": 1038.53125
+      },
+      "cpu_media_pct": {
+        "mediana": 156.92349725861476,
+        "min": 145.8168934673789,
+        "max": 162.72071154787017
+      }
+    }
+  },
+  "validacoes": {
+    "equivalencia": {
+      "amostras_identicas": 10000,
+      "campos": [
+        "indice",
+        "X",
+        "length",
+        "y",
+        "mask"
+      ]
+    },
+    "validacao": {
+      "iguais": [
+        "R2",
+        "R3",
+        "R4",
+        "retomado"
+      ],
+      "comparados": [
+        "pesos",
+        "previsoes",
+        "percurso"
+      ],
+      "adam_retomado_identico": true
+    },
+    "validacao_22": {
+      "iguais": [
+        "R2_22",
+        "R3_22",
+        "R4_22"
+      ],
+      "comparados": [
+        "pesos",
+        "previsoes",
+        "percurso"
+      ],
+      "adam_retomado_identico": null
+    },
+    "validacao_33": {
+      "iguais": [
+        "R2_33",
+        "R3_33",
+        "R4_33"
+      ],
+      "comparados": [
+        "pesos",
+        "previsoes",
+        "percurso"
+      ],
+      "adam_retomado_identico": null
+    }
+  },
+  "bootstrap": {
+    "contraste": "R4 - R1",
+    "seed_treino": 11,
+    "seed_bootstrap": 2026,
+    "entidades": 2000,
+    "repeticoes": 2000,
+    "validas": 2000,
+    "delta_ap": -0.0007586806810394586,
+    "ic95": [
+      -0.021864057630620683,
+      0.018961572047660816
+    ]
+  },
+  "execucoes": {
+    "R0": {
+      "comando": "python -m treino --dados ../shards --nproc 2 --passos 300",
+      "tempo_s": 34.92662141681649,
+      "rss_pico_mib": 890.953125,
+      "cpu_media_pct": 85.24923662860809,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "ap": 0.2545131552941974,
+      "seed_treino": null,
+      "nproc": 2,
+      "passos": 300
+    },
+    "R1": {
+      "comando": "python -m revisao.treino --dados ../shards --versao R1 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 300",
+      "tempo_s": 24.579881082987413,
+      "rss_pico_mib": 937.359375,
+      "cpu_media_pct": 136.33646640460907,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R1",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 17.0464834170416,
+      "exemplos_s": 2247.0323680781557,
+      "ranks": [
+        {
+          "leitura_s": 7.75789854163304,
+          "forward_s": 2.1087347897700965,
+          "backward_ddp_s": 7.02329188096337,
+          "adam_s": 0.13271806831471622,
+          "checkpoint_s": 0.011678250972181559,
+          "barreira_final_s": 0.000450249994173646,
+          "treino_s": 17.0464834170416,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 19.93981294799596,
+          "leitura_p95_ms": 48.1526960269548,
+          "percurso_sha256": "07a3ce929306588a3899ed4c76665d131c538605d950e82f80793d1fd3f8a5b1",
+          "perda_final_local": 0.15794958174228668,
+          "carga_inicial_s": 0.0039378751534968615
+        },
+        {
+          "leitura_s": 7.754252878017724,
+          "forward_s": 1.8418065875303,
+          "backward_ddp_s": 7.288374619325623,
+          "adam_s": 0.14838253962807357,
+          "checkpoint_s": 0.00018412363715469837,
+          "barreira_final_s": 0.0022066659294068813,
+          "treino_s": 17.044723249971867,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 20.487687550485134,
+          "leitura_p95_ms": 44.27546045044438,
+          "percurso_sha256": "78de86fc4fe92b184af31155b8b4e73d31fbef15379e660211f933937848d362",
+          "perda_final_local": 0.24404248595237732,
+          "carga_inicial_s": 0.0040369159542024136
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 12000,
+        "unicos": 6000,
+        "repetidos": 6000
+      },
+      "ap": 0.25264414080402753,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2777751519555429
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2402022536817227
+        }
+      },
+      "avaliacao_s": 3.367353041889146
+    },
+    "R1_22": {
+      "comando": "python -m revisao.treino --dados ../shards --versao R1 --nproc 2 --threads 1 --lote 64 --seed 22 --passos 300",
+      "tempo_s": 24.39190141716972,
+      "rss_pico_mib": 820.046875,
+      "cpu_media_pct": 148.5843058035996,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R1",
+      "seed_treino": 22,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 15.35764258285053,
+      "exemplos_s": 2494.1327937123015,
+      "ranks": [
+        {
+          "leitura_s": 6.939407377736643,
+          "forward_s": 1.735197995789349,
+          "backward_ddp_s": 6.522750463336706,
+          "adam_s": 0.14016470848582685,
+          "checkpoint_s": 0.007739374879747629,
+          "barreira_final_s": 0.000400792108848691,
+          "treino_s": 15.35764258285053,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 20.124062546528876,
+          "leitura_p95_ms": 35.53719003684824,
+          "percurso_sha256": "a80591b327b3981aa350c4a2a335bd6eefb3e902f0647f53ffebae831676eabe",
+          "perda_final_local": 0.17829418182373047,
+          "carga_inicial_s": 0.01358404103666544
+        },
+        {
+          "leitura_s": 6.953497422626242,
+          "forward_s": 1.717797328485176,
+          "backward_ddp_s": 6.530541581567377,
+          "adam_s": 0.1434098738245666,
+          "checkpoint_s": 9.925104677677155e-05,
+          "barreira_final_s": 0.001262041972950101,
+          "treino_s": 15.356688500149176,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 20.18779143691063,
+          "leitura_p95_ms": 36.3221874693409,
+          "percurso_sha256": "bf406ddba73f5fe206faaa5f61ce6fdfb7089b090798d29f21f1be75a9dc4569",
+          "perda_final_local": 0.33742305636405945,
+          "carga_inicial_s": 0.01288095791824162
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 12000,
+        "unicos": 6000,
+        "repetidos": 6000
+      },
+      "ap": 0.24369923748000386,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.26097152809916435
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.23793792606595804
+        }
+      },
+      "avaliacao_s": 3.5070743749383837
+    },
+    "R1_33": {
+      "comando": "python -m revisao.treino --dados ../shards --versao R1 --nproc 2 --threads 1 --lote 64 --seed 33 --passos 300",
+      "tempo_s": 20.350511791184545,
+      "rss_pico_mib": 937.78125,
+      "cpu_media_pct": 157.49986336896123,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R1",
+      "seed_treino": 33,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 12.767756624845788,
+      "exemplos_s": 3000.0571851018226,
+      "ranks": [
+        {
+          "leitura_s": 5.588494175579399,
+          "forward_s": 1.4526855438016355,
+          "backward_ddp_s": 5.597704751882702,
+          "adam_s": 0.1084241617936641,
+          "checkpoint_s": 0.009896209230646491,
+          "barreira_final_s": 0.00030104094184935093,
+          "treino_s": 12.767756624845788,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 16.4124583825469,
+          "leitura_p95_ms": 26.873852009885013,
+          "percurso_sha256": "45cf1c74baaa85471415d3d2071e5b04f63430b149db7e481e9c3d316253fe6b",
+          "perda_final_local": 0.22122076153755188,
+          "carga_inicial_s": 0.004517207853496075
+        },
+        {
+          "leitura_s": 5.612614340148866,
+          "forward_s": 1.4600300879683346,
+          "backward_ddp_s": 5.575672164559364,
+          "adam_s": 0.10857638041488826,
+          "checkpoint_s": 8.333357982337475e-05,
+          "barreira_final_s": 0.001169458031654358,
+          "treino_s": 12.766840625088662,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 16.53579098638147,
+          "leitura_p95_ms": 27.070756198372695,
+          "percurso_sha256": "cc07f36074e58b0efea1e2171c08b510b1b054735cf77f65921247a85f271689",
+          "perda_final_local": 0.30341020226478577,
+          "carga_inicial_s": 0.004700292134657502
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 12000,
+        "unicos": 6000,
+        "repetidos": 6000
+      },
+      "ap": 0.24085379562979908,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.25761201408158824
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.23535152412435367
+        }
+      },
+      "avaliacao_s": 2.847049499861896
+    },
+    "R2": {
+      "comando": "python -m revisao.treino --dados ../shards --versao R2 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 300",
+      "tempo_s": 19.078108875080943,
+      "rss_pico_mib": 806.875,
+      "cpu_media_pct": 159.6899715924844,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R2",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 11.917691041948274,
+      "exemplos_s": 3214.045393958976,
+      "ranks": [
+        {
+          "leitura_s": 5.170464661438018,
+          "forward_s": 1.400090588023886,
+          "backward_ddp_s": 5.233124701306224,
+          "adam_s": 0.09706645738333464,
+          "checkpoint_s": 0.006909333867952228,
+          "barreira_final_s": 0.00022608297877013683,
+          "treino_s": 11.917691041948274,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 14.97614593245089,
+          "leitura_p95_ms": 26.76320804748684,
+          "percurso_sha256": "759c67a4beab0f3aa43e4dcb79e352f5c17705f8281b15e843c49474c3d149a5",
+          "perda_final_local": 0.1758340299129486,
+          "carga_inicial_s": 0.006003832910209894
+        },
+        {
+          "leitura_s": 5.178557341685519,
+          "forward_s": 1.3301422875374556,
+          "backward_ddp_s": 5.302018248243257,
+          "adam_s": 0.09512803610414267,
+          "checkpoint_s": 7.670908235013485e-05,
+          "barreira_final_s": 0.0010516659822314978,
+          "treino_s": 11.916814500000328,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 14.984167064540088,
+          "leitura_p95_ms": 27.49987777788192,
+          "percurso_sha256": "271e660e70b2a39e0abe614d148d6612eae09d486582b6f9da0dddb1165af931",
+          "perda_final_local": 0.14596141874790192,
+          "carga_inicial_s": 0.007711458019912243
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2518854610513784,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2765129638174094
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2420062057036328
+        }
+      },
+      "avaliacao_s": 2.7331450418569148
+    },
+    "R2_22": {
+      "comando": "python -m revisao.treino --dados ../shards --versao R2 --nproc 2 --threads 1 --lote 64 --seed 22 --passos 300",
+      "tempo_s": 22.58980316692032,
+      "rss_pico_mib": 819.28125,
+      "cpu_media_pct": 150.0809019825648,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R2",
+      "seed_treino": 22,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 14.122957166982815,
+      "exemplos_s": 2712.179860571166,
+      "ranks": [
+        {
+          "leitura_s": 6.2695265910588205,
+          "forward_s": 1.6409084564074874,
+          "backward_ddp_s": 6.071379540022463,
+          "adam_s": 0.12022591102868319,
+          "checkpoint_s": 0.008167582098394632,
+          "barreira_final_s": 0.00022645806893706322,
+          "treino_s": 14.122957166982815,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 18.597853952087462,
+          "leitura_p95_ms": 31.226009677629918,
+          "percurso_sha256": "53427333d55ad8bef7499a7a552e875956e73124ffbcfa32167811ba0634c080",
+          "perda_final_local": 0.2602907121181488,
+          "carga_inicial_s": 0.005610165884718299
+        },
+        {
+          "leitura_s": 6.2558610767591745,
+          "forward_s": 1.64888437371701,
+          "backward_ddp_s": 6.082844675052911,
+          "adam_s": 0.1223019149620086,
+          "checkpoint_s": 9.029102511703968e-05,
+          "barreira_final_s": 0.0010559579823166132,
+          "treino_s": 14.122087666997686,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 18.492999952286482,
+          "leitura_p95_ms": 31.810231425333768,
+          "percurso_sha256": "6b73b6fcbeab48b817360548d5074a675e99b2c582836d53de29ee6f54ced89a",
+          "perda_final_local": 0.11102839559316635,
+          "carga_inicial_s": 0.005791042000055313
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.25591868226465525,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.28184465825378124
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.24579333807321038
+        }
+      },
+      "avaliacao_s": 3.417517959140241
+    },
+    "R2_33": {
+      "comando": "python -m revisao.treino --dados ../shards --versao R2 --nproc 2 --threads 1 --lote 64 --seed 33 --passos 300",
+      "tempo_s": 22.15109937498346,
+      "rss_pico_mib": 922.234375,
+      "cpu_media_pct": 152.4490070146923,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R2",
+      "seed_treino": 33,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 14.251555416965857,
+      "exemplos_s": 2687.706631263613,
+      "ranks": [
+        {
+          "leitura_s": 6.272527385037392,
+          "forward_s": 1.5760156088508666,
+          "backward_ddp_s": 6.24650383554399,
+          "adam_s": 0.12839950434863567,
+          "checkpoint_s": 0.013505165930837393,
+          "barreira_final_s": 0.000575292157009244,
+          "treino_s": 14.251555416965857,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 17.730916617438197,
+          "leitura_p95_ms": 32.24756879499182,
+          "percurso_sha256": "d9be8354fd8751b7209e50bf4d673286ffaa36e3e4e46d9c4722c82362145c17",
+          "perda_final_local": 0.1770963817834854,
+          "carga_inicial_s": 0.004112750058993697
+        },
+        {
+          "leitura_s": 6.332364300498739,
+          "forward_s": 1.5879664572421461,
+          "backward_ddp_s": 6.185324621852487,
+          "adam_s": 0.13327299593947828,
+          "checkpoint_s": 9.28761437535286e-05,
+          "barreira_final_s": 0.0016313749365508556,
+          "treino_s": 14.250503499992192,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 17.85427099093795,
+          "leitura_p95_ms": 32.475210283882916,
+          "percurso_sha256": "fb2d3f5dfcb66035764e7290075baaf819985886047515567e549acaa351fa31",
+          "perda_final_local": 0.3543091416358948,
+          "carga_inicial_s": 0.004015082959085703
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2548159225993835,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.273194529389825
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.24825142986710302
+        }
+      },
+      "avaliacao_s": 3.182956292061135
+    },
+    "R3": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R3 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 300",
+      "tempo_s": 12.790104333078489,
+      "rss_pico_mib": 896.40625,
+      "cpu_media_pct": 157.62954685880496,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R3",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 6.881157374940813,
+      "exemplos_s": 5566.505445652515,
+      "ranks": [
+        {
+          "leitura_s": 0.01687382417730987,
+          "forward_s": 1.386453666491434,
+          "backward_ddp_s": 5.367280129576102,
+          "adam_s": 0.0922341262921691,
+          "checkpoint_s": 0.007554835174232721,
+          "barreira_final_s": 0.0002781669609248638,
+          "treino_s": 6.881157374940813,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.04504143726080656,
+          "leitura_p95_ms": 0.09858277626335628,
+          "percurso_sha256": "759c67a4beab0f3aa43e4dcb79e352f5c17705f8281b15e843c49474c3d149a5",
+          "perda_final_local": 0.1758340299129486,
+          "carga_inicial_s": 0.02589391591027379
+        },
+        {
+          "leitura_s": 0.01642521470785141,
+          "forward_s": 1.4113246174529195,
+          "backward_ddp_s": 5.34580918145366,
+          "adam_s": 0.09597912104800344,
+          "checkpoint_s": 8.374964818358421e-05,
+          "barreira_final_s": 0.001523084007203579,
+          "treino_s": 6.879901999840513,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.044584041461348534,
+          "leitura_p95_ms": 0.09636699687689544,
+          "percurso_sha256": "271e660e70b2a39e0abe614d148d6612eae09d486582b6f9da0dddb1165af931",
+          "perda_final_local": 0.14596141874790192,
+          "carga_inicial_s": 0.026150332996621728
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2518854610513784,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2765129638174094
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2420062057036328
+        }
+      },
+      "avaliacao_s": 1.5412926669232547
+    },
+    "R3_22": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R3 --nproc 2 --threads 1 --lote 64 --seed 22 --passos 300",
+      "tempo_s": 17.432848499855027,
+      "rss_pico_mib": 821.109375,
+      "cpu_media_pct": 133.81211379307285,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R3",
+      "seed_treino": 22,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 9.133488666964695,
+      "exemplos_s": 4193.797287836287,
+      "ranks": [
+        {
+          "leitura_s": 0.018993155332282186,
+          "forward_s": 1.8801340041682124,
+          "backward_ddp_s": 7.076482083182782,
+          "adam_s": 0.1333985396195203,
+          "checkpoint_s": 0.010328126372769475,
+          "barreira_final_s": 0.0008068329188972712,
+          "treino_s": 9.133488666964695,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.05237502045929432,
+          "leitura_p95_ms": 0.11547551257535817,
+          "percurso_sha256": "53427333d55ad8bef7499a7a552e875956e73124ffbcfa32167811ba0634c080",
+          "perda_final_local": 0.2602907121181488,
+          "carga_inicial_s": 0.014600374968722463
+        },
+        {
+          "leitura_s": 0.02520670578815043,
+          "forward_s": 1.8924004200380296,
+          "backward_ddp_s": 7.069570254534483,
+          "adam_s": 0.13183895545080304,
+          "checkpoint_s": 0.00017404300160706043,
+          "barreira_final_s": 0.0016442500054836273,
+          "treino_s": 9.132638208102435,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.05210447125136852,
+          "leitura_p95_ms": 0.15942490426823497,
+          "percurso_sha256": "6b73b6fcbeab48b817360548d5074a675e99b2c582836d53de29ee6f54ced89a",
+          "perda_final_local": 0.11102839559316635,
+          "carga_inicial_s": 0.0120947090908885
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.25591868226465525,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.28184465825378124
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.24579333807321038
+        }
+      },
+      "avaliacao_s": 2.239921874832362
+    },
+    "R3_33": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R3 --nproc 2 --threads 1 --lote 64 --seed 33 --passos 300",
+      "tempo_s": 13.103092750068754,
+      "rss_pico_mib": 954.515625,
+      "cpu_media_pct": 155.87886223191717,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R3",
+      "seed_treino": 33,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 6.7286074159201235,
+      "exemplos_s": 5692.708406403884,
+      "ranks": [
+        {
+          "leitura_s": 0.015525128692388535,
+          "forward_s": 1.3578052478842437,
+          "backward_ddp_s": 5.237940625054762,
+          "adam_s": 0.0985307393129915,
+          "checkpoint_s": 0.007748124888166785,
+          "barreira_final_s": 0.00014295894652605057,
+          "treino_s": 6.7286074159201235,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.04595797508955002,
+          "leitura_p95_ms": 0.0898749683983624,
+          "percurso_sha256": "d9be8354fd8751b7209e50bf4d673286ffaa36e3e4e46d9c4722c82362145c17",
+          "perda_final_local": 0.1770963817834854,
+          "carga_inicial_s": 0.015212415950372815
+        },
+        {
+          "leitura_s": 0.015845456160604954,
+          "forward_s": 1.405346010113135,
+          "backward_ddp_s": 5.1969630741514266,
+          "adam_s": 0.09859021776355803,
+          "checkpoint_s": 7.225177250802517e-05,
+          "barreira_final_s": 0.0011315420269966125,
+          "treino_s": 6.727636333089322,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.0461044255644083,
+          "leitura_p95_ms": 0.0860501895658672,
+          "percurso_sha256": "fb2d3f5dfcb66035764e7290075baaf819985886047515567e549acaa351fa31",
+          "perda_final_local": 0.3543091416358948,
+          "carga_inicial_s": 0.015321874991059303
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2548159225993835,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.273194529389825
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.24825142986710302
+        }
+      },
+      "avaliacao_s": 1.680581416003406
+    },
+    "R4": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R4 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 300",
+      "tempo_s": 11.952383833006024,
+      "rss_pico_mib": 1038.53125,
+      "cpu_media_pct": 162.72071154787017,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R4",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 6.4237885838374496,
+      "exemplos_s": 5962.836338726129,
+      "ranks": [
+        {
+          "leitura_s": 0.014482219703495502,
+          "forward_s": 1.3354443227872252,
+          "backward_ddp_s": 4.95147587871179,
+          "adam_s": 0.08633870701305568,
+          "checkpoint_s": 0.026245832908898592,
+          "barreira_final_s": 0.00013370811939239502,
+          "treino_s": 6.4237885838374496,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.0429380452260375,
+          "leitura_p95_ms": 0.06917298305779697,
+          "percurso_sha256": "759c67a4beab0f3aa43e4dcb79e352f5c17705f8281b15e843c49474c3d149a5",
+          "perda_final_local": 0.1758340299129486,
+          "carga_inicial_s": 0.018073624931275845
+        },
+        {
+          "leitura_s": 0.014566912548616529,
+          "forward_s": 1.2914711248595268,
+          "backward_ddp_s": 4.973023251630366,
+          "adam_s": 0.10938529181294143,
+          "checkpoint_s": 0.025597832864150405,
+          "barreira_final_s": 0.00038458406925201416,
+          "treino_s": 6.423506374936551,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.04324992187321186,
+          "leitura_p95_ms": 0.07288524648174645,
+          "percurso_sha256": "271e660e70b2a39e0abe614d148d6612eae09d486582b6f9da0dddb1165af931",
+          "perda_final_local": 0.14596141874790192,
+          "carga_inicial_s": 0.01801362494006753
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2518854610513784,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2765129638174094
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2420062057036328
+        }
+      },
+      "avaliacao_s": 1.4972932499367744
+    },
+    "R4_22": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R4 --nproc 2 --threads 1 --lote 64 --seed 22 --passos 300",
+      "tempo_s": 14.63176624989137,
+      "rss_pico_mib": 878.984375,
+      "cpu_media_pct": 145.8168934673789,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R4",
+      "seed_treino": 22,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 7.632529709022492,
+      "exemplos_s": 5018.519607558218,
+      "ranks": [
+        {
+          "leitura_s": 0.02006345149129629,
+          "forward_s": 1.5259617960546166,
+          "backward_ddp_s": 5.9190673308912665,
+          "adam_s": 0.12150449212640524,
+          "checkpoint_s": 0.030179831897839904,
+          "barreira_final_s": 0.0001324161421507597,
+          "treino_s": 7.632529709022492,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.048625050112605095,
+          "leitura_p95_ms": 0.12390661286190158,
+          "percurso_sha256": "53427333d55ad8bef7499a7a552e875956e73124ffbcfa32167811ba0634c080",
+          "perda_final_local": 0.2602907121181488,
+          "carga_inicial_s": 0.12846133299171925
+        },
+        {
+          "leitura_s": 0.018851535627618432,
+          "forward_s": 1.5293387863785028,
+          "backward_ddp_s": 5.921161053702235,
+          "adam_s": 0.11758220428600907,
+          "checkpoint_s": 0.030642706668004394,
+          "barreira_final_s": 0.00042070820927619934,
+          "treino_s": 7.632283791899681,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.048666493967175484,
+          "leitura_p95_ms": 0.10873381979763508,
+          "percurso_sha256": "6b73b6fcbeab48b817360548d5074a675e99b2c582836d53de29ee6f54ced89a",
+          "perda_final_local": 0.11102839559316635,
+          "carga_inicial_s": 0.12854570895433426
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.25591868226465525,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.28184465825378124
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.24579333807321038
+        }
+      },
+      "avaliacao_s": 1.6775842909701169
+    },
+    "R4_33": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R4 --nproc 2 --threads 1 --lote 64 --seed 33 --passos 300",
+      "tempo_s": 12.884409124962986,
+      "rss_pico_mib": 908.75,
+      "cpu_media_pct": 156.92349725861476,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R4",
+      "seed_treino": 33,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 6.629292249912396,
+      "exemplos_s": 5777.992364193354,
+      "ranks": [
+        {
+          "leitura_s": 0.015554537996649742,
+          "forward_s": 1.341173502150923,
+          "backward_ddp_s": 5.13664275011979,
+          "adam_s": 0.0980082075111568,
+          "checkpoint_s": 0.026828542817384005,
+          "barreira_final_s": 0.00015187496319413185,
+          "treino_s": 6.629292249912396,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.046687666326761246,
+          "leitura_p95_ms": 0.08795784087851644,
+          "percurso_sha256": "d9be8354fd8751b7209e50bf4d673286ffaa36e3e4e46d9c4722c82362145c17",
+          "perda_final_local": 0.1770963817834854,
+          "carga_inicial_s": 0.04403379117138684
+        },
+        {
+          "leitura_s": 0.015985917998477817,
+          "forward_s": 1.3359743722248822,
+          "backward_ddp_s": 5.143387044779956,
+          "adam_s": 0.09628362022340298,
+          "checkpoint_s": 0.026406666031107306,
+          "barreira_final_s": 0.0005057498347014189,
+          "treino_s": 6.6289347091224045,
+          "exemplos": 19152,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.04662491846829653,
+          "leitura_p95_ms": 0.0944294850341976,
+          "percurso_sha256": "fb2d3f5dfcb66035764e7290075baaf819985886047515567e549acaa351fa31",
+          "perda_final_local": 0.3543091416358948,
+          "carga_inicial_s": 0.0439453748986125
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2548159225993835,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.273194529389825
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.24825142986710302
+        }
+      },
+      "avaliacao_s": 1.5705242911353707
+    },
+    "T150": {
+      "comando": "python -m revisao.treino --dados ../blocos_150 --versao R4 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 300",
+      "tempo_s": 14.244884917046875,
+      "rss_pico_mib": 933.765625,
+      "cpu_media_pct": 142.20070120580073,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R4",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 4000,
+      "exemplos": 37536,
+      "treino_s": 7.571423999965191,
+      "exemplos_s": 4957.587898943788,
+      "ranks": [
+        {
+          "leitura_s": 0.017556994687765837,
+          "forward_s": 1.571399299427867,
+          "backward_ddp_s": 5.804706210969016,
+          "adam_s": 0.12514911987818778,
+          "checkpoint_s": 0.039096123771741986,
+          "barreira_final_s": 0.000300833024084568,
+          "treino_s": 7.571423999965191,
+          "exemplos": 18768,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.04812551196664572,
+          "leitura_p95_ms": 0.1171921263448894,
+          "percurso_sha256": "88425cd5fa2eaf04dd0e1da3f043a822c7d2a29b03221f062e58235eb37424ba",
+          "perda_final_local": 0.2414279580116272,
+          "carga_inicial_s": 0.029144667088985443
+        },
+        {
+          "leitura_s": 0.018341632559895515,
+          "forward_s": 1.6510757042560726,
+          "backward_ddp_s": 5.721442427253351,
+          "adam_s": 0.12885136413387954,
+          "checkpoint_s": 0.038714623311534524,
+          "barreira_final_s": 0.00035645882599055767,
+          "treino_s": 7.571329083060846,
+          "exemplos": 18768,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.04887511022388935,
+          "leitura_p95_ms": 0.10973956668749463,
+          "percurso_sha256": "505c830788b4acaa231daec88ffd0f0d5be84a2d7b93933706d234623992a242",
+          "perda_final_local": 0.3678072690963745,
+          "carga_inicial_s": 0.02898254105821252
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 4000,
+        "unicos": 4000,
+        "repetidos": 0
+      },
+      "ap": 0.2749631085304584,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2749631085304584
+        }
+      },
+      "avaliacao_s": 1.8331907079555094
+    },
+    "equivalencia": {
+      "comando": "python -m revisao.validar dados",
+      "tempo_s": 5.377761041978374,
+      "rss_pico_mib": 242.96875,
+      "cpu_media_pct": 85.38906679108754,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "geracao": {
+      "comando": "python -m gerar_dados --seed 0 --saida ../dados",
+      "tempo_s": 1.8919978749472648,
+      "rss_pico_mib": 147.453125,
+      "cpu_media_pct": 94.3011951347847,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "interrompido": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R4 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 150",
+      "tempo_s": 9.681760832900181,
+      "rss_pico_mib": 838.6875,
+      "cpu_media_pct": 145.55548437131375,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R4",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 150,
+      "n_treino": 6000,
+      "exemplos": 19152,
+      "treino_s": 3.657070124987513,
+      "exemplos_s": 5236.979151463604,
+      "ranks": [
+        {
+          "leitura_s": 0.009124912554398179,
+          "forward_s": 0.7517673748079687,
+          "backward_ddp_s": 2.8163798437453806,
+          "adam_s": 0.05545048927888274,
+          "checkpoint_s": 0.01854645903222263,
+          "barreira_final_s": 0.00014400016516447067,
+          "treino_s": 3.657070124987513,
+          "exemplos": 9576,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.046228873543441296,
+          "leitura_p95_ms": 0.10734616080299018,
+          "percurso_sha256": "adc6f686860ad78aa000451feb8cbc0e7c499fb4751b52ddfca0ef1613d4450d",
+          "perda_final_local": 0.106709323823452,
+          "carga_inicial_s": 0.04578200005926192
+        },
+        {
+          "leitura_s": 0.008091797586530447,
+          "forward_s": 0.7661214575637132,
+          "backward_ddp_s": 2.8055761221330613,
+          "adam_s": 0.05308712716214359,
+          "checkpoint_s": 0.01831491617485881,
+          "barreira_final_s": 0.0002536668907850981,
+          "treino_s": 3.6569392080418766,
+          "exemplos": 9576,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.0472294632345438,
+          "leitura_p95_ms": 0.09039604337885969,
+          "percurso_sha256": "4eb427079ddd7586eb97f1cf69547ccf6f8f13e6cbc74ead78794f11f617e380",
+          "perda_final_local": 0.3070633113384247,
+          "carga_inicial_s": 0.048893375089392066
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.2500179221917456,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.28415111987496644
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2342292086657853
+        }
+      },
+      "avaliacao_s": 1.5359843748155981
+    },
+    "preparo": {
+      "comando": "python -m revisao.preparo --dados ../dados --saida ../blocos",
+      "tempo_s": 0.8378404998220503,
+      "rss_pico_mib": 157.90625,
+      "cpu_media_pct": 69.11927223892823,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "preparo_150": {
+      "comando": "python -m revisao.preparo --dados ../dados --saida ../blocos_150 --dia 150",
+      "tempo_s": 0.6296867500059307,
+      "rss_pico_mib": 167.1875,
+      "cpu_media_pct": 89.74682856113417,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "preparo_original": {
+      "comando": "python -m prep_pipeline --dados ../dados --saida ../shards",
+      "tempo_s": 11.600907291984186,
+      "rss_pico_mib": 158.4375,
+      "cpu_media_pct": 94.52061481067604,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "retomado": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R4 --nproc 2 --threads 1 --lote 64 --seed 11 --passos 300 --retomar ../interrompido/ckpt.pt",
+      "tempo_s": 8.948645290918648,
+      "rss_pico_mib": 946.140625,
+      "cpu_media_pct": 152.36600012335822,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1,
+      "versao": "R4",
+      "seed_treino": 11,
+      "nproc": 2,
+      "lote_local": 64,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 19152,
+      "treino_s": 3.2983888329472393,
+      "exemplos_s": 5806.471271274267,
+      "ranks": [
+        {
+          "leitura_s": 0.00835250411182642,
+          "forward_s": 0.678770704427734,
+          "backward_ddp_s": 2.543507541064173,
+          "adam_s": 0.04895499860867858,
+          "checkpoint_s": 0.013502791989594698,
+          "barreira_final_s": 0.00015116692520678043,
+          "treino_s": 3.2983888329472393,
+          "exemplos": 9576,
+          "inicio_passo": 150,
+          "leitura_p50_ms": 0.046708970330655575,
+          "leitura_p95_ms": 0.08503335993736964,
+          "percurso_sha256": "759c67a4beab0f3aa43e4dcb79e352f5c17705f8281b15e843c49474c3d149a5",
+          "perda_final_local": 0.1758340299129486,
+          "carga_inicial_s": 0.0419019169639796
+        },
+        {
+          "leitura_s": 0.007638239534571767,
+          "forward_s": 0.674703759374097,
+          "backward_ddp_s": 2.54987971088849,
+          "adam_s": 0.04758216324262321,
+          "checkpoint_s": 0.013368875021114945,
+          "barreira_final_s": 0.00024112500250339508,
+          "treino_s": 3.298266249941662,
+          "exemplos": 9576,
+          "inicio_passo": 150,
+          "leitura_p50_ms": 0.04612503107637167,
+          "leitura_p95_ms": 0.08545988239347933,
+          "percurso_sha256": "271e660e70b2a39e0abe614d148d6612eae09d486582b6f9da0dddb1165af931",
+          "perda_final_local": 0.14596141874790192,
+          "carga_inicial_s": 0.04137341701425612
+        }
+      ],
+      "ap": 0.2518854610513784,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2765129638174094
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2420062057036328
+        }
+      },
+      "avaliacao_s": 1.488410416059196
+    },
+    "um_processo": {
+      "comando": "python -m revisao.treino --dados ../blocos --versao R4 --nproc 1 --threads 2 --lote 128 --seed 11 --passos 300",
+      "tempo_s": 21.544135582866147,
+      "rss_pico_mib": 532.03125,
+      "cpu_media_pct": 96.4510822542622,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 2,
+      "versao": "R4",
+      "seed_treino": 11,
+      "nproc": 1,
+      "lote_local": 128,
+      "passos": 300,
+      "n_treino": 6000,
+      "exemplos": 38304,
+      "treino_s": 13.115763667039573,
+      "exemplos_s": 2920.455184493713,
+      "ranks": [
+        {
+          "leitura_s": 0.030639630276709795,
+          "forward_s": 2.745328375371173,
+          "backward_ddp_s": 10.143321675248444,
+          "adam_s": 0.14204153837636113,
+          "checkpoint_s": 0.037520583253353834,
+          "barreira_final_s": 2.829195000231266e-05,
+          "treino_s": 13.115763667039573,
+          "exemplos": 38304,
+          "inicio_passo": 0,
+          "leitura_p50_ms": 0.08362496737390757,
+          "leitura_p95_ms": 0.20358945475891232,
+          "percurso_sha256": "0d156e6021a8ad8600713602651046cf21bdee4b552579f31d00a531e21134b4",
+          "perda_final_local": 0.16089773178100586,
+          "carga_inicial_s": 0.04749029199592769
+        }
+      ],
+      "epoca_0": {
+        "consumidos": 6000,
+        "unicos": 6000,
+        "repetidos": 0
+      },
+      "ap": 0.25188533595956236,
+      "cortes": {
+        "150": {
+          "n": 2000,
+          "positivos": 184,
+          "prevalencia": 0.092,
+          "ap": 0.2765129638174094
+        },
+        "180": {
+          "n": 2000,
+          "positivos": 201,
+          "prevalencia": 0.1005,
+          "ap": 0.2420062057036328
+        }
+      },
+      "avaliacao_s": 1.7089203330688179
+    },
+    "validacao": {
+      "comando": "python -m revisao.validar treinos",
+      "tempo_s": 1.9631462499964982,
+      "rss_pico_mib": 271.875,
+      "cpu_media_pct": 88.630744449279,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "validacao_22": {
+      "comando": "python -m revisao.validar treinos --sufixo _22",
+      "tempo_s": 2.45746941678226,
+      "rss_pico_mib": 281.40625,
+      "cpu_media_pct": 82.91550462784622,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    },
+    "validacao_33": {
+      "comando": "python -m revisao.validar treinos --sufixo _33",
+      "tempo_s": 2.0877561250235885,
+      "rss_pico_mib": 271.859375,
+      "cpu_media_pct": 81.79908196800068,
+      "intervalo_s": 0.1,
+      "threads_por_processo": 1
+    }
+  }
+}

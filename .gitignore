@@ -1,0 +1,13 @@
+.venv/
+.venv-docs/
+__pycache__/
+*.py[cod]
+.DS_Store
+documentacao/node_modules/
+runs/
+*.zip
+tests/
+0ld/
+documentacao/RETOMADA.md
+documentacao/ic_*.py
+estudo/05_challenger/challenger/executar_ajustado.py

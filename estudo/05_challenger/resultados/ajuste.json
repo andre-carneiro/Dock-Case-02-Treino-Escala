@@ -1,0 +1,16 @@
+{
+  "params": {
+    "n_estimators": 100,
+    "learning_rate": 0.05979707601563646,
+    "num_leaves": 5,
+    "min_child_samples": 20,
+    "reg_lambda": 0.09806788502305787,
+    "colsample_bytree": 0.48312987685899406,
+    "subsample": 0.8878545720035576,
+    "subsample_freq": 1
+  },
+  "ap_validacao": 0.22978455266776454,
+  "tentativa": 13,
+  "n": 40,
+  "seed": 11
+}
