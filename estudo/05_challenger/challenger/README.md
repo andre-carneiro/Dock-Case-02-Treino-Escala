@@ -12,7 +12,7 @@
 6. **Interpretação:** AP conjunta, AP por corte e precisão e cobertura dos positivos ao priorizar 5% das entidades por dia (100 casos). Essa capacidade é ilustrativa, não um limite comercial. A AP conjunta reordena os 4.000 escores. Não usar 0,5 como regra de bloqueio nem interpretar AP como acurácia.
 7. **SHAP:** `pred_contrib=True` do LightGBM calcula TreeSHAP. Validar em cada linha que o valor de base mais as contribuições coincide com o escore bruto (log-odds). Positivo aumenta o escore e negativo diminui. A importância global é a média absoluta sobre o teste, não o efeito de aumentar a variável. Variáveis correlacionadas podem dividir ou trocar importância. SHAP não identifica causas de fraude.
 
-## Resultados publicados (17/12/2026)
+## Primeira rodada (17/12/2026), mantida como registro
 
 | Modelo | Atributos | AP conjunta | AP 150 | AP 180 |
 |--|--:|--:|--:|--:|
@@ -39,6 +39,35 @@ Mudança de protocolo pedida após a primeira rodada: os itens 2, 3 e 5 previam 
 | LightGBM · Boruta | 0,282 (0,241–0,329) | +0,030 (0,002 a 0,060) | 0,223 (0,180–0,280) | −0,052 (−0,107 a −0,003) |
 
 IC por bootstrap de entidades (2.000 reamostragens, semente 2026). Comandos, em pastas novas: `./ativar.sh -m challenger.executar_ajustado --base runs/v1 --saida runs/challenger_ajustado` e `./ativar.sh documentacao/ic_challenger_ajustado.py`.
+
+## Desenho final: dois cenários de treino, o mesmo teste (18/12/2026)
+
+Esta é a comparação usada na apresentação e no relatório v2. Substitui a "simulação do dia 150", que testava só o corte 150 e por isso não era comparável ao teste oficial.
+
+| Cenário | Treino | Teste | GRU (M0) | LightGBM (M1 a M3) |
+|--|--|--|--|--|
+| A · oficial | 60, 90, 120 | 150 e 180, 4.000 pares | R4 | busca: ajuste no 60, validação no 120; modelo final em 60/90/120 |
+| B · sem o 120 | 60, 90 | os mesmos 4.000 pares | T150 (normalização até 90), mantida até o 180 | busca: ajuste no 60, validação no 90; modelo final em 60/90, Boruta refeito |
+
+O rótulo do corte 120 só fica completo no dia 171, dentro do período de teste; por isso A é retrospectivo. B usa só o que se sabia no dia 150 e não retreina até o 180. Como o teste é o mesmo, a comparação com a GRU é pareada dentro de cada cenário, e A − B mede o efeito de treinar com o corte 120. A GRU do cenário B não foi retreinada: os pesos publicados de T150 pontuam também o corte 180, e no 150 os escores reproduzem os publicados.
+
+| Modelo | A: AP (IC 95%) | A: Δ vs GRU | B: AP (IC 95%) | B: Δ vs GRU | A − B |
+|--|--:|--:|--:|--:|--:|
+| M0 · GRU | 0,252 (0,219–0,292) | | 0,253 (0,221–0,294) | | −0,001 (−0,014 a 0,009) |
+| M1 · 12 Dock | 0,268 (0,230–0,310) | +0,016 (−0,008 a 0,041) | 0,289 (0,248–0,337) | +0,035 (0,004 a 0,069) | −0,021 (−0,048 a 0,004) |
+| M2 · completo | 0,289 (0,248–0,338) | +0,037 (0,009 a 0,067) | 0,262 (0,226–0,307) | +0,008 (−0,020 a 0,037) | +0,028 (0,000 a 0,055) |
+| M3 · Boruta (35 · 20) | 0,282 (0,241–0,329) | +0,030 (0,002 a 0,060) | 0,225 (0,197–0,259) | −0,029 (−0,061 a 0,001) | +0,057 (0,023 a 0,091) |
+
+AP conjunta nos 4.000 pares; IC por bootstrap pareado de entidades (2.000 reamostragens, semente 2026), com AP por corte em `ic.json`. Leitura: com o corte 120, os modelos com mais atributos superam a GRU; sem ele, só o de 12 atributos. Uma explicação plausível, não testada: o gerador aumenta o risco de um perfil a partir do dia 120 e só o corte 120 tem alvo depois dessa mudança.
+
+Resultados em [resultados_cenarios/](../resultados_cenarios/). Comandos, em pastas novas:
+
+```bash
+./ativar.sh estudo/05_challenger/challenger/gru_congelada.py --saida runs/gru_t150_150_180
+./ativar.sh estudo/05_challenger/challenger/executar_cenarios.py --saida runs/challenger_cenarios
+./ativar.sh documentacao/ic_challenger_cenarios.py
+./ativar.sh documentacao/consolidar_cenarios.py
+```
 
 ## Reprodução
 

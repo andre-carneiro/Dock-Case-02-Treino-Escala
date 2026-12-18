@@ -1,0 +1,31 @@
+{
+  "treino": [
+    60,
+    90
+  ],
+  "teste": [
+    150,
+    180
+  ],
+  "pesos": "T150/ckpt.pt",
+  "normalizacao": {
+    "media_log_valor_treino": 3.6725591987024666,
+    "desvio_log_valor_treino": 0.8409580932910021
+  },
+  "diferenca_max_150": 2.3745727517621162e-07,
+  "ap": 0.2533584108227972,
+  "cortes": {
+    "150": {
+      "n": 2000,
+      "positivos": 184,
+      "prevalencia": 0.092,
+      "ap": 0.2749631085304584
+    },
+    "180": {
+      "n": 2000,
+      "positivos": 201,
+      "prevalencia": 0.1005,
+      "ap": 0.24190663611758362
+    }
+  }
+}

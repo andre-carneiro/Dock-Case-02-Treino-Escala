@@ -7,11 +7,11 @@ Previsão de fraude por entidade com GRU em CPU. Leia as pastas nesta ordem. O e
 | [case/](case/) | Código recebido da Dock, sem alteração |
 | [estudo/01_revisao/](estudo/01_revisao/) | Revisão do pipeline e a bateria única da V1 |
 | [estudo/02_preparo/](estudo/02_preparo/) | 600 execuções do preparo. Ganho mediano **15,09×** |
-| [estudo/03_treino/](estudo/03_treino/) | 400 treinos. R1 → R4: **−44,27%** no laço |
-| [estudo/04_escala/](estudo/04_escala/) | 900 treinos. Melhor configuração **P4T1**, **2,19×**. Proposta de GPU |
-| [estudo/05_challenger/](estudo/05_challenger/) | LightGBM, Optuna, Boruta e SHAP. AP **0,2893** contra **0,2519** da GRU |
+| [estudo/03_treino/](estudo/03_treino/) | 400 treinos. T1 → T4: **1,79×** no laço (IC 95%: 1,76–1,80) |
+| [estudo/04_escala/](estudo/04_escala/) | 900 treinos. Melhor configuração **4×1**, **2,19×** contra 1×1. Proposta de GPU |
+| [estudo/05_challenger/](estudo/05_challenger/) | GRU contra LightGBM em dois cenários de treino com o mesmo teste. Sem o corte 120, só o LightGBM de 12 atributos supera a GRU |
 | [documentacao/](documentacao/) | Plano, roteiro da apresentação e geradores |
-| [entrega/](entrega/) | Relatório, apresentação e síntese para a banca |
+| [entrega/](entrega/) | Relatórios (v2, alinhado à apresentação, e o primeiro) e síntese |
 **Comece aqui:** [plano](documentacao/PLANO_EXECUCAO.md) · [roteiro dos slides](documentacao/BASE_APRESENTACAO.md) · [método](documentacao/METODO.md).
 
 Os números publicados estão em `estudo/*/resultados/`. A pasta `runs/` é local: dados gerados, checkpoints e logs não entram no repositório. Também ficam de fora ambientes virtuais, `node_modules`, arquivos zip, notas internas de sessão e os testes de contrato.
@@ -100,8 +100,8 @@ python -m pip install -r estudo/05_challenger/challenger/requirements.txt
 
 Sementes: dados 0; treino pareado de 1 a 100; ordem das baterias 2026; treino único do R4 e do challenger 11. Os resultados publicados ficam em `estudo/*/resultados/`. O pacote sem dados brutos nem checkpoints é `entrega/case-dock-completo.zip`.
 
-**Ferramentas e autoria:** scripts originais fornecidos no case. Assistente de IA no IDE
-(Grok Build) usado para planejar, escrever e executar o código da revisão, testes, análise,
+**Ferramentas e autoria:** scripts originais fornecidos no case. Assistentes de IA (Grok Build,
+no IDE, e Claude) usados para planejar, escrever e executar o código da revisão, testes, análise,
 documentação e geradores de relatório e slides. Dados exclusivamente do gerador recebido.
 Bibliotecas e comandos de geração dos materiais em [METODO.md](documentacao/METODO.md).
 
