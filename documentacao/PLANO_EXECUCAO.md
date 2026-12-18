@@ -258,7 +258,7 @@ Estimativa de esforço humano para planejamento, sem contar espera de processame
 - [x] **README curto:** instalação, V1, treino rápido, complementos (400, 600, 900 e challenger), sementes, GPU e declaração de IA. [README.md](../README.md).
 - [x] **Métricas:** `entrega/metricas.json` (V1), `ablacao/`, `treino_400/`, `escala_900/` e `challenger/`. Protocolos separados; os números do plano e do relatório foram lidos desses arquivos.
 - [x] **Relatório de 5 páginas:** [entrega/relatorio.pdf](../entrega/relatorio.pdf), regenerado com a proposta de GPU.
-- [x] **Apresentação:** [entrega/apresentacao.pptx](../entrega/apresentacao.pptx), 10 slides e notas para 14 minutos, incluindo o slide de GPU. O ensaio falado continua por fazer.
+- [ ] **Apresentação:** a versão em `entrega/` foi retirada porque não é a atual. A primeira versão está em [estudo/01_revisao/resultados/v1/apresentacao.pptx](../estudo/01_revisao/resultados/v1/apresentacao.pptx).
 - [x] **Pacote:** [entrega/case-dock-completo.zip](entrega/case-dock-completo.zip), sem dados brutos nem checkpoints. Inclui código, testes, documentos e métricas.
 
 ## 6. O que estudar, em ordem

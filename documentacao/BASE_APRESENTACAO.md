@@ -4,7 +4,7 @@
 
 **Decisão:** adotar o preparo em blocos, a partição dos exemplos entre processos e o checkpoint completo. Manter uma avaliação separada para a previsão no dia 150. O resultado demonstrado é computacional; não há evidência suficiente de que a GRU detecte mais fraudes.
 
-Este é o material de estudo, não o relatório de cinco páginas. O roteiro abaixo registra a V1 e as ablações. Na defesa atual, seguir as notas da [apresentação](../entrega/apresentacao.pptx) e complementar com [escala e GPUs](../estudo/04_escala/escala/README.md) e [LightGBM e SHAP](../estudo/05_challenger/challenger/README.md). [Estado da entrega](RETOMADA.md).
+Este é o material de estudo, não o relatório de cinco páginas. O roteiro abaixo registra a V1 e as ablações. A apresentação atual está sendo montada à parte. A primeira versão permanece em [estudo/01_revisao/resultados/v1/apresentacao.pptx](../estudo/01_revisao/resultados/v1/apresentacao.pptx). Complementar com [escala e GPUs](../estudo/04_escala/escala/README.md) e [LightGBM e SHAP](../estudo/05_challenger/challenger/README.md). [Estado da entrega](RETOMADA.md).
 
 **Três números para abrir a apresentação, cada um com seu denominador:**
 

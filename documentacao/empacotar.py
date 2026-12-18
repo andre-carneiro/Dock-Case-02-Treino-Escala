@@ -31,7 +31,7 @@ ARQUIVOS = {
                      "RETOMADA.md", "relatorio_final.py", "defesa.cjs", "consolidar.py",
                      "empacotar.py", "relatorio.py", "apresentacao.cjs",
                      "requirements.txt", "package.json", "package-lock.json"],
-    "entrega": ["sintese.json", "relatorio.pdf", "apresentacao.pptx"],
+    "entrega": ["sintese.json", "relatorio.pdf"],
 }
 
 
