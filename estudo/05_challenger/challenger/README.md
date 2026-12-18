@@ -25,7 +25,7 @@ No dia 150 operacional (só 60/90): Dock-12 **0,2921**, completo **0,2642**, Bor
 
 **SHAP (média |φ| no teste oficial):** completo → `lv_med_tot`, `n_tot`, `v_p50_20`, `n_60`, `gap_med_30`. Boruta → `n_tot`, `v_p50_20`, `gap_med_50`, `lv_med_tot`, `gap_med_60`.
 
-Artefatos: [resumo](../resultados/resumo.json) · [Optuna](../resultados/optuna.csv) · [Boruta](../resultados/oficial/boruta.csv) · [SHAP](../resultados/oficial/).
+Os artefatos desta rodada (`estudo/05_challenger/resultados/`) saíram da versão atual do repositório e ficam no histórico do git.
 
 ## Rodada com Optuna em todos os LightGBM (17/12/2026)
 
@@ -38,7 +38,7 @@ Mudança de protocolo pedida após a primeira rodada: os itens 2, 3 e 5 previam 
 | LightGBM · completo | 0,289 (0,248–0,338) | +0,037 (0,009 a 0,067) | 0,277 (0,223–0,346) | +0,002 (−0,051 a 0,053) |
 | LightGBM · Boruta | 0,282 (0,241–0,329) | +0,030 (0,002 a 0,060) | 0,223 (0,180–0,280) | −0,052 (−0,107 a −0,003) |
 
-IC por bootstrap de entidades (2.000 reamostragens, semente 2026). Comandos, em pastas novas: `./ativar.sh -m challenger.executar_ajustado --base runs/v1 --saida runs/challenger_ajustado` e `./ativar.sh documentacao/ic_challenger_ajustado.py`.
+IC por bootstrap de entidades (2.000 reamostragens, semente 2026). Comandos, em pastas novas: `./ativar.sh -m challenger.executar_ajustado --base runs/v1 --saida runs/challenger_ajustado` ; o script de intervalos dessa rodada está no histórico do git.
 
 ## Desenho final: dois cenários de treino, o mesmo teste (18/12/2026)
 

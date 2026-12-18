@@ -1,10 +1,10 @@
 # Guia para auditar e iterar a primeira versão
 
-**Atualização:** [estado e próximos passos](RETOMADA.md) · [roteiro e anexos técnicos](BASE_APRESENTACAO.md). O comando `experimentos.py tudo` reproduz a V1, não as baterias posteriores.
+**Atualização:** o comando `experimentos.py tudo` reproduz a V1, não as baterias posteriores.
 
-- Os [400 treinos](PLANO_EXECUCAO.md#etapa-7) substituem os três pares exploratórios na comparação R1–R4: `python treino_400.py --base runs/v1 --saida runs/treino_replica`. A leitura R2 → R3 teve ganho mediano pareado de 1,775× em 100 sementes. Nenhum novo bootstrap de AP.
+- Os [400 treinos](../estudo/03_treino/README.md) substituem os três pares exploratórios na comparação R1–R4: `python treino_400.py --base runs/v1 --saida runs/treino_replica`. A leitura R2 → R3 teve ganho mediano pareado de 1,775× em 100 sementes. Nenhum novo bootstrap de AP.
 - O [fatorial de CPU](../estudo/04_escala/escala/README.md) (900 treinos) fixou a semente 11 e variou processos × threads. Melhor: **P4T1**. Resultados em `estudo/04_escala/resultados/`. A migração para GPU e vários nós está em [GPU.md](../estudo/04_escala/GPU.md) e não foi medida.
-- O [challenger](../estudo/05_challenger/challenger/README.md) muda o modelo e os atributos (não mede ganho do pipeline). Resultados em `estudo/05_challenger/resultados/`. Relatório atual: `relatorio.py`, que segue a apresentação; os geradores antigos estão no histórico do git.
+- O [challenger](../estudo/05_challenger/challenger/README.md) muda o modelo e os atributos (não mede ganho do pipeline). Resultados finais em `estudo/05_challenger/resultados_cenarios/`. Relatório atual: `relatorio.py`, que segue a apresentação; os geradores antigos estão no histórico do git.
 
 Para estudar o preparo em detalhe, consulte [Da transação à entrada da GRU](PREPARO.md). A nota acompanha a entidade 52, compara o código e a complexidade, sugere um slide e separa a V1 da ablação concluída.
 
@@ -77,21 +77,8 @@ O processo 0 grava um temporário e substitui o último checkpoint atomicamente.
 - `ap` usa `average_precision_score` nos logits, não área trapezoidal. A AP oficial conjunta reordena os dois cortes juntos. `cortes` informa prevalência e positivos. T150 usa só 60/90 no treino e estatísticas até 90; no dia 180 o próprio R4 já usa só rótulos maduros. Não misturar T150 com o benchmark de velocidade.
 - `bootstrap` compara R4 e R1 da seed 11 na mesma população oficial, com 2.000 reamostragens e seed 2026. Cada entidade recebe um peso de multiplicidade comum aos dois cortes e modelos. O intervalo percentil é condicional aos modelos e às datas observados. Incluir zero não é demonstrar equivalência. A igualdade numérica da troca de armazenamento é verificada separadamente.
 
-## Documentos da defesa
+## Documentos da entrega
 
-O relatório atual é produzido por `python documentacao/relatorio.py`, a partir dos resultados publicados em `estudo/*/resultados` por `consolidar_cenarios.py`. Manter os arquivos originais em `estudo/01_revisao/resultados/v1/`.
+O relatório (`entrega/relatorio.pdf`) é produzido por `python documentacao/relatorio.py`, a partir dos resultados publicados em `estudo/*/resultados` por `consolidar_cenarios.py`. A apresentação (`entrega/apresentacao.pdf` e `.pptx`) foi exportada do editor de slides. Os geradores e documentos da primeira versão ficam no histórico do git.
 
-### Geradores históricos da V1
-
-**Atenção:** os comandos históricos abaixo gravam nos mesmos caminhos dos documentos atuais. Usar somente em cópia separada do projeto.
-
-Os artefatos usam `entrega/metricas.json` como entrada. Para atualizar a versão publicada, indique `--destino entrega` em `publicar.py` após revisar a rodada. Os textos interpretativos devem ser relidos se os resultados mudarem.
-
-```bash
-python -m pip install -r documentacao/requirements.txt
-# geradores da V1 (relatorio.py e apresentacao.cjs antigos): recuperar do histórico do git
-npm ci --prefix documentacao
-node documentacao/apresentacao.cjs
-```
-
-ReportLab gera o PDF; PptxGenJS e JSZip geram o PowerPoint. Esses pacotes são dispensáveis para o treino. As ferramentas de IA ajudaram no planejamento, código, testes, análise e redação dos arquivos novos; os números são lidos das execuções locais, não simulados pela IA. O ambiente da rodada é registrado antes da instalação de dependências de documentação.
+ReportLab gera o PDF do relatório. As ferramentas de IA ajudaram no planejamento, código, testes, análise e redação dos arquivos novos; os números são lidos das execuções locais, não simulados pela IA.

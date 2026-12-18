@@ -3,7 +3,7 @@
 **Case 02 · Preparo dos dados na V1**  
 [Enunciado](../README.md) · [Método geral](METODO.md) · [Original](../case/prep_pipeline.py) · [Revisão](../estudo/01_revisao/revisao/preparo.py) · [Métricas](../estudo/01_revisao/resultados/metricas.json)
 
-**Para a nova defesa:** o [documento-base](BASE_APRESENTACAO.md) conecta a entidade 52 ao treino da GRU. Esta nota cobre a preparação sequencial. O [challenger tabular](../estudo/05_challenger/challenger/README.md) usa os mesmos pares e alvos, mas agrega janelas de tempo em vez de limitar cada histórico a 64 eventos. O custo desses atributos não integra as 600 medições.
+Esta nota cobre a preparação sequencial. O [challenger tabular](../estudo/05_challenger/challenger/README.md) usa os mesmos pares e alvos, mas agrega janelas de tempo em vez de limitar cada histórico a 64 eventos. O custo desses atributos não integra as 600 medições.
 
 Mudamos a forma de localizar, transformar e gravar o histórico de cada cliente. A Dock já fornecia o gerador, as cinco variáveis, o alvo e o limite de 64 eventos. Na [bateria de 600 execuções](../estudo/02_preparo/ablacao/README.md), o ganho mediano do preparo foi de **15,09× (IC 95%: 14,75–15,30×)**. A comparação inicial da V1 havia registrado 13,85× em uma única rodada. A seção 5 explica a diferença.
 

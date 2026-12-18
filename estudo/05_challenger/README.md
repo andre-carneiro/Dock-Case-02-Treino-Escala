@@ -4,6 +4,6 @@ GRU contra três LightGBM (12 atributos da Dock, 231 atributos e Boruta), cada L
 
 - [challenger/](challenger/): atributos, treino, dicionário e protocolo. O desenho final está na seção "Desenho final" do [README](challenger/README.md).
 - [resultados_cenarios/](resultados_cenarios/): desenho final, com previsões, Optuna, Boruta, SHAP e intervalos.
-- [resultados/](resultados/): primeira rodada, mantida como registro.
+- A primeira rodada (pasta `resultados/`) fica no histórico do git.
 
 Comandos: ver [challenger/README.md](challenger/README.md#desenho-final-dois-cenários-de-treino-o-mesmo-teste-18122026).
