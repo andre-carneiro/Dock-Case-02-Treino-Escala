@@ -67,7 +67,9 @@ def comparar(treino, teste, todas, gru, pasta, oficial, corte_ajuste, corte_vali
         raise ValueError("Treino operacional com rótulos imaturos")
     if not set(treino.corte).isdisjoint(teste.corte):
         raise ValueError("Cortes sobrepostos")
-    ajuste = treino.loc[treino.corte == corte_ajuste]
+    # corte_ajuste may be one cut or several (e.g. 60 and 90, validated on 120).
+    cortes_ajuste = [int(c) for c in np.atleast_1d(corte_ajuste)]
+    ajuste = treino.loc[treino.corte.isin(cortes_ajuste)]
     valid = treino.loc[treino.corte == corte_valid]
     # Tuning must only see labels mature by the validation cut (and, operationally, by the test day).
     if (not len(ajuste) or not len(valid) or ajuste.rotulo_disponivel_em.max() > corte_valid + 51
@@ -80,7 +82,8 @@ def comparar(treino, teste, todas, gru, pasta, oficial, corte_ajuste, corte_vali
     if len(ref) != len(teste) or pred.gru.isna().any():
         raise ValueError("GRU e LightGBM não compartilham os mesmos pares e alvos")
     info = {"gru": metricas(pred, "gru"),
-            "validacao": dict(corte_ajuste=corte_ajuste, corte_valid=corte_valid)}
+            "validacao": dict(corte_ajuste=cortes_ajuste[0] if len(cortes_ajuste) == 1 else cortes_ajuste,
+                                  corte_valid=corte_valid)}
     for nome in ("dock12", "completo", "boruta"):
         inicio = perf_counter()
         atributos = FEATURE_COLS if nome == "dock12" else todas

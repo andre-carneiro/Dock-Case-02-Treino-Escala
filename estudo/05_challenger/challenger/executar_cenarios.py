@@ -8,8 +8,8 @@ The day-150 model is frozen and scores both test cuts.
 Both scenarios score the same 4,000 (client, cut) pairs of cuts 150 and 180, so every model is
 compared with the GRU pair by pair, and A minus B isolates the effect of training on cut 120.
 LightGBM models (M1 dock12, M2 completo, M3 boruta) follow executar_ajustado: a 40-trial Optuna
-search per model and scenario (fit on cut 60, validate on the latest training cut), then a final
-fit on all training cuts. The GRU keeps the original hyperparameters; its scenario-B scores
+search per model and scenario, fitted on the earlier training cuts and validated on the latest one
+(A: fit 60/90, validate 120; B: fit 60, validate 90), then a final fit on all training cuts. The GRU keeps the original hyperparameters; its scenario-B scores
 come from gru_congelada.py. Writes a new folder.
 """
 import sys
@@ -44,7 +44,7 @@ def executar(base, gru_b, saida):
               RAIZ / "case/comum.py", RAIZ / "case/features_tabulares.py"]
     dados = dict(seed=SEED, seed_dados=0, dados_sha256=hash_arquivos(arquivos),
                  codigo_sha256=hash_arquivos(fontes),
-                 protocolo="cenários A (60/90/120) e B (60/90), teste comum em 150 e 180",
+                 protocolo="cenários A (60/90/120) e B (60/90), teste comum em 150 e 180; optuna ajusta nos cortes anteriores e valida no último corte de treino",
                  versoes={k: version(k) for k in ("lightgbm", "optuna", "Boruta", "pandas",
                                                   "numpy", "scikit-learn", "scipy")})
     ev, rotulos = carregar(base / "dados")
@@ -57,7 +57,7 @@ def executar(base, gru_b, saida):
     teste = df.loc[df.corte.isin([150, 180])]
     # oficial=True only switches on SHAP and allows immature training labels (scenario A).
     dados["A"] = comparar(df.loc[df.corte.isin([60, 90, 120])], teste, cols,
-                          base / "R4/previsoes.csv", saida / "A", True, 60, 120)
+                          base / "R4/previsoes.csv", saida / "A", True, (60, 90), 120)
     treino_b = df.loc[df.corte.isin([60, 90])]
     if treino_b.rotulo_disponivel_em.max() > 150:
         raise ValueError("Cenário B com rótulos imaturos no dia 150")
@@ -71,6 +71,6 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--base", type=Path, default=RAIZ / "runs/v1")
     cli.add_argument("--gru-b", type=Path, default=RAIZ / "runs/gru_t150_150_180/previsoes.csv")
-    cli.add_argument("--saida", type=Path, default=RAIZ / "runs/challenger_cenarios")
+    cli.add_argument("--saida", type=Path, default=RAIZ / "runs/challenger_cenarios_ajuste")
     args = cli.parse_args()
     executar(args.base.resolve(), args.gru_b.resolve(), args.saida.resolve())

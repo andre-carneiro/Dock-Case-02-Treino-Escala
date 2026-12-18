@@ -79,7 +79,7 @@ Use `--dia 150` no preparo em uma nova pasta para simular a operação nessa dat
 | Preparo, 100 razões pareadas | `estudo/02_preparo/resultados/resumo.json` | 15,09× (IC 95%: 14,75–15,30×) |
 | Treino, 100 sementes | `estudo/03_treino/resultados/medicoes.csv` | R1 → R4: −44,27% no laço |
 | Escala, 900 treinos | `estudo/04_escala/resultados/resumo.json` | P4T1, 2,19× contra P1T1 |
-| LightGBM | `estudo/05_challenger/resultados/resumo.json` | AP 0,2893 contra 0,2519 da GRU |
+| LightGBM, dois cenários | `estudo/05_challenger/resultados_cenarios/ic.json` | sem o corte 120, M1 0,289 contra 0,253 da GRU (IC da diferença: 0,004 a 0,069) |
 | Primeira bateria | `estudo/01_revisao/resultados/metricas.json` | Uma execução por configuração |
 
 Semente dos dados: 0. Semente de ordem das baterias: 2026. Treino único da revisão e do challenger: 11. Treino pareado: sementes 1 a 100.

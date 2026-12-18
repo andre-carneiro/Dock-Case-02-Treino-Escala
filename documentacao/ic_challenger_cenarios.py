@@ -97,7 +97,7 @@ def main(entrada, saida):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--entrada", type=Path, default=RAIZ / "runs/challenger_cenarios")
-    cli.add_argument("--saida", type=Path, default=RAIZ / "runs/ic_challenger_cenarios")
+    cli.add_argument("--entrada", type=Path, default=RAIZ / "runs/challenger_cenarios_ajuste")
+    cli.add_argument("--saida", type=Path, default=RAIZ / "runs/ic_challenger_cenarios_ajuste")
     args = cli.parse_args()
     main(args.entrada, args.saida)
