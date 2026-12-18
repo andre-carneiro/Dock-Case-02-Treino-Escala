@@ -28,7 +28,7 @@ ARQUIVOS = {
     "estudo/05_challenger/resultados/operacional150": ["boruta.csv", "previsoes.csv"],
     "tests": ["test_pipeline.py", "test_ablacao.py", "test_atributos.py"],
     "documentacao": ["BASE_APRESENTACAO.md", "METODO.md", "PREPARO.md", "PLANO_EXECUCAO.md",
-                     "RETOMADA.md", "relatorio_final.py", "defesa.cjs", "consolidar.py",
+                     "RETOMADA.md", "defesa.cjs", "consolidar.py",
                      "empacotar.py", "relatorio.py", "apresentacao.cjs",
                      "requirements.txt", "package.json", "package-lock.json"],
     "entrega": ["sintese.json", "relatorio.pdf"],

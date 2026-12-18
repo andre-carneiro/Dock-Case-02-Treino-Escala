@@ -4,7 +4,7 @@
 
 - Os [400 treinos](PLANO_EXECUCAO.md#etapa-7) substituem os três pares exploratórios na comparação R1–R4: `python treino_400.py --base runs/v1 --saida runs/treino_replica`. A leitura R2 → R3 teve ganho mediano pareado de 1,775× em 100 sementes. Nenhum novo bootstrap de AP.
 - O [fatorial de CPU](../estudo/04_escala/escala/README.md) (900 treinos) fixou a semente 11 e variou processos × threads. Melhor: **P4T1**. Resultados em `estudo/04_escala/resultados/`. A migração para GPU e vários nós está em [GPU.md](../estudo/04_escala/GPU.md) e não foi medida.
-- O [challenger](../estudo/05_challenger/challenger/README.md) muda o modelo e os atributos (não mede ganho do pipeline). Resultados em `estudo/05_challenger/resultados/`. Documentos atuais: `relatorio_final.py` + `defesa.cjs`, não os geradores históricos da V1.
+- O [challenger](../estudo/05_challenger/challenger/README.md) muda o modelo e os atributos (não mede ganho do pipeline). Resultados em `estudo/05_challenger/resultados/`. Relatório atual: `relatorio.py`, que segue a apresentação; os geradores antigos estão no histórico do git.
 
 Para estudar o preparo em detalhe, consulte [Da transação à entrada da GRU](PREPARO.md). A nota acompanha a entidade 52, compara o código e a complexidade, sugere um slide e separa a V1 da ablação concluída.
 
@@ -79,7 +79,7 @@ O processo 0 grava um temporário e substitui o último checkpoint atomicamente.
 
 ## Documentos da defesa
 
-As versões atuais são produzidas por `python documentacao/relatorio_final.py` e `node documentacao/defesa.cjs`, com `entrega/sintese.json` para incluir os resultados complementares. Manter os arquivos originais em `estudo/01_revisao/resultados/v1/`.
+O relatório atual é produzido por `python documentacao/relatorio.py`, com `entrega/sintese.json` para incluir os resultados complementares. Manter os arquivos originais em `estudo/01_revisao/resultados/v1/`.
 
 ### Geradores históricos da V1
 
