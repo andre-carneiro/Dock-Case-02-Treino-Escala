@@ -237,7 +237,7 @@ def treino(d, med, ic_tr):
     d.abrir("Resultados: treino", "Ler os dados em memória reduziu o laço de treino em 44%, e o checkpoint completo "
             "não custou tempo",
             f"De T1 a T4, o laço ficou {fmt(t['R1->R4']['ganho_mediano'])} vez mais rápido (IC 95%: "
-            f"{faixa_ic(t['R1->R4']['ic95'])}) e o comando inteiro, {fmt(c['R1->R4']['ganho_mediano'])} vez. A "
+            f"{faixa_ic(t['R1->R4']['ic95'])}) e o treino completo, {fmt(c['R1->R4']['ganho_mediano'])} vez. A "
             "qualidade do modelo não mudou.")
     d.p("Chamamos de laço de treino os 300 passos repetidos: ler um lote de 64 exemplos, calcular a perda, sincronizar "
         "os gradientes, atualizar os pesos e gravar o checkpoint a cada 50 passos, no processo mais lento, sem "
@@ -255,7 +255,7 @@ def treino(d, med, ic_tr):
                    f"{t['R1->R4']['mais_rapida']} de 100"])
     d.tabela(linhas, [17, 37, 10, 22, 14], destaque=5, altura=17, alinhar_esquerda=2)
     d.nota(f"Medianas em 100 sementes; entre parênteses, intervalos de 95%. Cada ganho compara a versão com a anterior na "
-           f"mesma semente. Comando inteiro, com inicialização e avaliação: {fmt(med['R1']['tempo_s'])} s em T1 e "
+           f"mesma semente. Treino completo, com inicialização e avaliação: {fmt(med['R1']['tempo_s'])} s em T1 e "
            f"{fmt(med['R4']['tempo_s'])} s em T4.")
     d.h("T2 corrige, mas não acelera")
     d.p("No original, os dois processos embaralhavam e liam a base inteira: 12.000 leituras para 6.000 exemplos por "
@@ -282,7 +282,7 @@ def escala(d, esc, ic_esc, reg):
     b0, bp, bt, bpt = reg["coeficiente"]
     d.abrir("Resultados: escala e próximos passos", "Quatro processos com uma thread cada foram a melhor configuração",
             f"Com quatro processos de uma thread (4×1), o laço ficou {fmt(t['P1T1->P4T1']['ganho_mediano'])} vezes mais "
-            f"rápido que com um (IC 95%: {faixa_ic(t['P1T1->P4T1']['ic95'])}), e o comando inteiro, "
+            f"rápido que com um (IC 95%: {faixa_ic(t['P1T1->P4T1']['ic95'])}), e o treino completo, "
             f"{fmt(c['P1T1->P4T1']['ganho_mediano'])} vez. Acrescentar threads a esses processos piorou o tempo.")
     d.p("Cruzamos 1, 2 e 4 processos com 1, 2 e 4 threads por processo, cada combinação um treino T4 completo com o "
         "mesmo lote global de 128 exemplos dividido entre os processos, em 100 rodadas, num total de 900 treinos.")
