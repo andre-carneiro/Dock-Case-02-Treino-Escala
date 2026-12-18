@@ -11,7 +11,7 @@ Previsão de fraude por entidade com GRU em CPU. Leia as pastas nesta ordem. O e
 | [estudo/04_escala/](estudo/04_escala/) | 900 treinos. Melhor configuração **4×1**, **2,19×** contra 1×1. Proposta de GPU |
 | [estudo/05_challenger/](estudo/05_challenger/) | GRU contra LightGBM em dois cenários de treino com o mesmo teste. Sem o corte 120, só o LightGBM de 12 atributos supera a GRU |
 | [documentacao/](documentacao/) | Plano, roteiro da apresentação e geradores |
-| [entrega/](entrega/) | Relatório alinhado à apresentação e síntese |
+| [entrega/](entrega/) | Relatório (5 páginas) e apresentação, em PDF e PowerPoint |
 **Comece aqui:** [plano](documentacao/PLANO_EXECUCAO.md) · [roteiro dos slides](documentacao/BASE_APRESENTACAO.md) · [método](documentacao/METODO.md).
 
 Os números publicados estão em `estudo/*/resultados/`. A pasta `runs/` é local: dados gerados, checkpoints e logs não entram no repositório. Também ficam de fora ambientes virtuais, `node_modules`, arquivos zip, notas internas de sessão e os testes de contrato.

@@ -79,7 +79,7 @@ O processo 0 grava um temporário e substitui o último checkpoint atomicamente.
 
 ## Documentos da defesa
 
-O relatório atual é produzido por `python documentacao/relatorio.py`, com `entrega/sintese.json` para incluir os resultados complementares. Manter os arquivos originais em `estudo/01_revisao/resultados/v1/`.
+O relatório atual é produzido por `python documentacao/relatorio.py`, a partir dos resultados publicados em `estudo/*/resultados` por `consolidar_cenarios.py`. Manter os arquivos originais em `estudo/01_revisao/resultados/v1/`.
 
 ### Geradores históricos da V1
 
@@ -89,7 +89,7 @@ Os artefatos usam `entrega/metricas.json` como entrada. Para atualizar a versão
 
 ```bash
 python -m pip install -r documentacao/requirements.txt
-python documentacao/relatorio.py
+# geradores da V1 (relatorio.py e apresentacao.cjs antigos): recuperar do histórico do git
 npm ci --prefix documentacao
 node documentacao/apresentacao.cjs
 ```

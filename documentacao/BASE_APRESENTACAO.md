@@ -1,5 +1,7 @@
 # Como acelerar o treino de uma GRU sem mudar o problema de fraude
 
+> **Registro histórico.** Este documento guarda o planejamento e a primeira rodada, com a nomenclatura interna (R1 a R4, P2T1 etc.) e números antigos do challenger. Os resultados finais estão em [entrega/relatorio.pdf](../entrega/relatorio.pdf), na apresentação em `entrega/` e em [estudo/05_challenger/resultados_cenarios](../estudo/05_challenger/resultados_cenarios/).
+
 **Dock · Case 02 · Documento de trabalho para apresentação, relatório e defesa técnica**
 
 **Decisão:** adotar o preparo em blocos, a partição dos exemplos entre processos e o checkpoint completo. Manter uma avaliação separada para a previsão no dia 150. O resultado demonstrado é computacional; não há evidência suficiente de que a GRU detecte mais fraudes.

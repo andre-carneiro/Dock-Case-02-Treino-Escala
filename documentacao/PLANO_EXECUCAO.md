@@ -1,5 +1,7 @@
 # Dock | Plano de execução do case 02 — Treino em escala e dados
 
+> **Registro histórico.** Este documento guarda o planejamento e a primeira rodada, com a nomenclatura interna (R1 a R4, P2T1 etc.) e números antigos do challenger. Os resultados finais estão em [entrega/relatorio.pdf](../entrega/relatorio.pdf), na apresentação em `entrega/` e em [estudo/05_challenger/resultados_cenarios](../estudo/05_challenger/resultados_cenarios/).
+
 > **Fechamento experimental · 17/12/2026.** Etapas 7–9 concluídas. Estado curto e comandos: [RETOMADA.md](RETOMADA.md). [Etapa 7](#etapa-7): 400 treinos. [Etapa 8](#etapa-8): 900 medições de escala e proposta de GPU. [Etapa 9](#etapa-9): LightGBM, Boruta e SHAP. As caixas de seleção preservam o planejamento inicial, não o status da entrega.
 
 **Pergunta central:** conseguimos treinar a mesma GRU de forma mais eficiente, com distribuição correta dos dados e resultados que possam ser reproduzidos? E quais conclusões sobre fraude seriam válidas no dia em que a previsão teria de ser feita?
